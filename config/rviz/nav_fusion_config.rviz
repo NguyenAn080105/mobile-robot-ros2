@@ -89,32 +89,27 @@ Visualization Manager:
           Show Axes: false
           Show Trail: false
           Value: true
-        us_bot_left_link:
+        us_mid_bot_left_link:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        us_bot_right_link:
+        us_mid_bot_right_link:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        us_mid_1_left_link:
+        us_mid_top_left_link:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        us_mid_1_right_link:
+        us_mid_top_right_link:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        us_mid_2_left_link:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        us_mid_2_right_link:
+        us_top_left_link:
           Alpha: 1
           Show Axes: false
           Show Trail: false
@@ -159,17 +154,15 @@ Visualization Manager:
           Value: true
         right_wheel:
           Value: true
-        us_bot_left_link:
+        us_mid_bot_left_link:
           Value: true
-        us_bot_right_link:
+        us_mid_bot_right_link:
           Value: true
-        us_mid_1_left_link:
+        us_mid_top_left_link:
           Value: true
-        us_mid_1_right_link:
+        us_mid_top_right_link:
           Value: true
-        us_mid_2_left_link:
-          Value: true
-        us_mid_2_right_link:
+        us_top_left_link:
           Value: true
         us_top_left_link:
           Value: true
@@ -192,17 +185,15 @@ Visualization Manager:
                     {}
                   laser_frame:
                     {}
-                  us_bot_left_link:
+                  us_mid_bot_left_link:
                     {}
-                  us_bot_right_link:
+                  us_mid_bot_right_link:
                     {}
-                  us_mid_1_left_link:
+                  us_mid_top_left_link:
                     {}
-                  us_mid_1_right_link:
+                  us_mid_top_right_link:
                     {}
-                  us_mid_2_left_link:
-                    {}
-                  us_mid_2_right_link:
+                  us_top_left_link:
                     {}
                   us_top_left_link:
                     {}
@@ -229,7 +220,7 @@ Visualization Manager:
       Enabled: true
       Invert Rainbow: false
       Max Color: 255; 255; 255
-      Max Intensity: 0
+      Max Intensity: 22
       Min Color: 0; 0; 0
       Min Intensity: 0
       Name: LaserScan
@@ -271,7 +262,7 @@ Visualization Manager:
       Class: rviz_default_plugins/Map
       Color Scheme: costmap
       Draw Behind: false
-      Enabled: false
+      Enabled: true
       Name: Local_Costmap
       Topic:
         Depth: 5
@@ -361,110 +352,6 @@ Visualization Manager:
         Reliability Policy: Reliable
         Value: /received_global_plan
       Value: true
-    - Alpha: 0.5
-      Buffer Length: 1
-      Class: rviz_default_plugins/Range
-      Color: 255; 255; 255
-      Enabled: true
-      Name: top_left
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        History Policy: Keep Last
-        Reliability Policy: Reliable
-        Value: /ultrasonic/us_top_left
-      Value: true
-    - Alpha: 0.5
-      Buffer Length: 1
-      Class: rviz_default_plugins/Range
-      Color: 255; 255; 255
-      Enabled: true
-      Name: top_right
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        History Policy: Keep Last
-        Reliability Policy: Reliable
-        Value: /ultrasonic/us_top_right
-      Value: true
-    - Alpha: 0.5
-      Buffer Length: 1
-      Class: rviz_default_plugins/Range
-      Color: 255; 255; 255
-      Enabled: true
-      Name: mid_1_left
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        History Policy: Keep Last
-        Reliability Policy: Reliable
-        Value: /ultrasonic/us_mid_1_left
-      Value: true
-    - Alpha: 0.5
-      Buffer Length: 1
-      Class: rviz_default_plugins/Range
-      Color: 255; 255; 255
-      Enabled: true
-      Name: mid_1_right
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        History Policy: Keep Last
-        Reliability Policy: Reliable
-        Value: /ultrasonic/us_mid_1_right
-      Value: true
-    - Alpha: 0.5
-      Buffer Length: 1
-      Class: rviz_default_plugins/Range
-      Color: 255; 255; 255
-      Enabled: true
-      Name: mid_2_left
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        History Policy: Keep Last
-        Reliability Policy: Reliable
-        Value: /ultrasonic/us_mid_2_left
-      Value: true
-    - Alpha: 0.5
-      Buffer Length: 1
-      Class: rviz_default_plugins/Range
-      Color: 255; 255; 255
-      Enabled: true
-      Name: mid_2_right
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        History Policy: Keep Last
-        Reliability Policy: Reliable
-        Value: /ultrasonic/us_mid_2_right
-      Value: true
-    - Alpha: 0.5
-      Buffer Length: 1
-      Class: rviz_default_plugins/Range
-      Color: 255; 255; 255
-      Enabled: true
-      Name: bot_left
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        History Policy: Keep Last
-        Reliability Policy: Reliable
-        Value: /ultrasonic/us_bot_left
-      Value: true
-    - Alpha: 0.5
-      Buffer Length: 1
-      Class: rviz_default_plugins/Range
-      Color: 255; 255; 255
-      Enabled: true
-      Name: bot_right
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        History Policy: Keep Last
-        Reliability Policy: Reliable
-        Value: /ultrasonic/us_bot_right
-      Value: true
   Enabled: true
   Global Options:
     Background Color: 48; 48; 48
@@ -503,25 +390,25 @@ Visualization Manager:
   Views:
     Current:
       Class: rviz_default_plugins/Orbit
-      Distance: 5.8157243728637695
+      Distance: 6.433844566345215
       Enable Stereo Rendering:
         Stereo Eye Separation: 0.05999999865889549
         Stereo Focal Distance: 1
         Swap Stereo Eyes: false
         Value: false
       Focal Point:
-        X: 0.28344249725341797
-        Y: -0.22394371032714844
-        Z: 0.44095516204833984
+        X: -3.139371633529663
+        Y: 5.94312047958374
+        Z: -1.0522632598876953
       Focal Shape Fixed Size: true
       Focal Shape Size: 0.05000000074505806
       Invert Z Axis: false
       Name: Current View
       Near Clip Distance: 0.009999999776482582
-      Pitch: 1.5697963237762451
+      Pitch: 1.535202980041504
       Target Frame: <Fixed Frame>
       Value: Orbit (rviz)
-      Yaw: 0.11235713213682175
+      Yaw: 6.061312675476074
     Saved:
       - Class: rviz_default_plugins/Orbit
         Distance: 1.7000000476837158

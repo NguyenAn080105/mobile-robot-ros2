@@ -26,10 +26,8 @@ from collections import deque
 SENSOR_PITCH = {
     'us_top_left':    0.0,
     'us_top_right':   0.0,
-    'us_mid_1_left':  0.0,
-    'us_mid_1_right': 0.0,
-    'us_mid_2_left':  0.0,
-    'us_mid_2_right': 0.0,
+    'us_mid_left':    0.0,
+    'us_mid_right':   0.0,
     'us_bot_left':    0.0,
     'us_bot_right':   0.0,
 }
@@ -38,21 +36,18 @@ SENSOR_PITCH = {
 WHEEL_RADIUS = 0.08255  # m
 
 SENSOR_HEIGHT = {
-    'us_top_left':    0.48 + WHEEL_RADIUS,   # ≈ 0.563m
-    'us_top_right':   0.48 + WHEEL_RADIUS,   # ≈ 0.563m
-    'us_mid_1_left':  0.36 + WHEEL_RADIUS,   # ≈ 0.443m
-    'us_mid_1_right': 0.36 + WHEEL_RADIUS,   # ≈ 0.443m
-    'us_mid_2_left':  0.24 + WHEEL_RADIUS,   # ≈ 0.323m
-    'us_mid_2_right': 0.24 + WHEEL_RADIUS,   # ≈ 0.323m
-    'us_bot_left':    0.12 + WHEEL_RADIUS,   # ≈ 0.203m
-    'us_bot_right':   0.12 + WHEEL_RADIUS,   # ≈ 0.203m
+    'us_top_left':    0.445 + WHEEL_RADIUS,
+    'us_top_right':   0.445 + WHEEL_RADIUS,
+    'us_mid_left':    0.29 + WHEEL_RADIUS,
+    'us_mid_right':   0.29 + WHEEL_RADIUS,
+    'us_bot_left':    0.03 + WHEEL_RADIUS,
+    'us_bot_right':   0.03 + WHEEL_RADIUS,
 }
-
 
 class UltrasonicFusionNode(Node):
 
     # ── Ngưỡng phát hiện vật cản (tất cả sensors ngang) ────────────────────
-    OBSTACLE_THRESHOLD = 0.4  # m — nếu sensor đọc < 0.4m → có vật cản (cảnh báo nguy hiểm)
+    OBSTACLE_THRESHOLD = 0.4
     SENSOR_X_OFFSET = 0.35
 
     # ── Drop detection cho us_bot ────────────────────────────────────────────
@@ -60,7 +55,7 @@ class UltrasonicFusionNode(Node):
     # Nếu đọc được khoảng cách ngắn ở us_bot → vật cản thấp (bậc thang, đồ vật thấp)
     # Drop detection phức tạp hơn với sensor ngang — cần thêm sensor chúi xuống nếu cần
     # Tạm thời: us_bot dùng obstacle threshold thấp để cảnh báo vật cản thấp
-    DROP_THRESHOLD = 0.40  # m — nếu us_bot < 0.40m → vật cản sát đất/bậc thang
+    DROP_THRESHOLD = 0.40
 
     FILTER_WINDOW   = 5
     CANCEL_COOLDOWN = 2.0
@@ -69,10 +64,9 @@ class UltrasonicFusionNode(Node):
         super().__init__('ultrasonic_fusion_node')
 
         self.sensor_names = [
-            'us_top_left',    'us_top_right',
-            'us_mid_1_left',  'us_mid_1_right',
-            'us_mid_2_left',  'us_mid_2_right',
-            'us_bot_left',    'us_bot_right',
+            'us_top_left', 'us_top_right',
+            'us_mid_left', 'us_mid_right',
+            'us_bot_left', 'us_bot_right',
         ]
 
         self.buffers = {n: deque(maxlen=self.FILTER_WINDOW) for n in self.sensor_names}
@@ -84,10 +78,8 @@ class UltrasonicFusionNode(Node):
         self.sensor_angles = {
             'us_top_left':    (math.radians(0), 0.0),
             'us_top_right':   (math.radians(0), 0.0),
-            'us_mid_1_left':  (math.radians(0), 0.0),
-            'us_mid_1_right': (math.radians(0), 0.0),
-            'us_mid_2_left':  (math.radians(0), 0.0),
-            'us_mid_2_right': (math.radians(0), 0.0),
+            'us_mid_left':    (math.radians(0), 0.0),
+            'us_mid_right':   (math.radians(0), 0.0),
             'us_bot_left':    (math.radians(0), 0.0),
             'us_bot_right':   (math.radians(0), 0.0),
         }
@@ -169,8 +161,7 @@ class UltrasonicFusionNode(Node):
         # Kiểm tra theo thứ tự ưu tiên (thấp → cao)
         priority_order = [
             ['us_bot_left',    'us_bot_right'],
-            ['us_mid_2_left',  'us_mid_2_right'],
-            ['us_mid_1_left',  'us_mid_1_right'],
+            ['us_mid_left',  'us_mid_right'],
             ['us_top_left',    'us_top_right'],
         ]
 

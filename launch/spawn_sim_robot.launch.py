@@ -13,9 +13,9 @@ def generate_launch_description():
     pkg_gazebo_ros = get_package_share_directory('gazebo_ros')
 
     # ====================== PATH ======================
-    default_model_path  = os.path.join(pkg_share, 'urdf', 'mobile_robot_v3.urdf.xacro')
+    default_model_path  = os.path.join(pkg_share, 'urdf', 'mobile_robot.urdf.xacro')
     default_world_path  = os.path.join(pkg_share, 'worlds', 'sim_room_v2.world')
-    default_rviz_config = os.path.join(pkg_share, 'config', 'rviz', 'rviz_config.rviz')
+    default_rviz_config = os.path.join(pkg_share, 'config', 'rviz', 'robot_display.rviz')
     ekf_config_path     = os.path.join(pkg_share, 'config', 'ekf.yaml')
     filter_config       = os.path.join(pkg_share, 'config', 'laser_filter.yaml')
 

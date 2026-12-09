@@ -11,7 +11,7 @@ def generate_launch_description():
     pkg_share = get_package_share_directory(package_name)
     pkg_nav2_bringup = get_package_share_directory('nav2_bringup')
 
-    default_model_path  = os.path.join(pkg_share, 'urdf', 'mobile_robot_v3.urdf.xacro')
+    default_model_path  = os.path.join(pkg_share, 'urdf', 'mobile_robot.urdf.xacro')
     default_world_path  = os.path.join(pkg_share, 'worlds', 'sim_room_v2.world')
     default_rviz_config = os.path.join(pkg_share, 'config', 'rviz', 'nav_fusion_config.rviz')
     nav2_params         = os.path.join(pkg_share, 'config', 'nav2_params.yaml')

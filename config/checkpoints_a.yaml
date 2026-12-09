@@ -1,0 +1,210 @@
+checkpoints:
+  - display_name: Sanh chinh Toa A
+    id: 0
+    name: sanh_chinh_toa_a
+    orientation:
+      w: 0.948812
+      x: 0.0
+      y: 0.0
+      z: 0.315843
+    position:
+      x: 17.3577
+      y: 12.3487
+      z: 0.0
+
+  - display_name: Thu vien
+    id: 100
+    name: thu_vien
+    orientation:
+      w: 0.378048
+      x: 0.0
+      y: 0.0
+      z: -0.925786
+    position:
+      x: 38.3722
+      y: 13.7636
+      z: 0.0
+
+  - display_name: A101 - Phong Cong tac sinh vien
+    id: 101
+    name: phong_cong_tac_sinh_vien
+    orientation:
+      w: 0.00862903
+      x: 0.0
+      y: 0.0
+      z: -0.999963
+    position:
+      x: 26.415
+      y: 8.99736
+      z: 0.0
+
+  - display_name: A102 - Phong Dao tao Dai hoc chinh quy
+    id: 102
+    name: phong_dao_tao_dai_hoc_chinh_quy
+    orientation:
+      w: 0.708042
+      x: 0.0
+      y: 0.0
+      z: 0.706171
+    position:
+      x: 22.6005
+      y: 8.50697
+      z: 0.0
+
+  - display_name: A103 - Phong Y te
+    id: 103
+    name: phong_y_te
+    orientation:
+      w: 0.00888725
+      x: 0.0
+      y: 0.0
+      z: -0.999961
+    position:
+      x: 31.6676
+      y: -11.7065
+      z: 0.0
+
+  - display_name: A106 - Phong hoc Chuong trinh tien tien
+    id: 106
+    name: phong_hoc_chuong_trinh_tien_tien
+    orientation:
+      w: 0.944123
+      x: 0.0
+      y: 0.0
+      z: -0.329595
+    position:
+      x: 17.7113
+      y: -15.9002
+      z: 0.0
+
+  - display_name: A110 - Phong Thi nghiem He thong thong tin
+    id: 110
+    name: phong_thi_nghiem_he_thong_thong_tin
+    orientation:
+      w: 0.421471
+      x: 0.0
+      y: 0.0
+      z: -0.906842
+    position:
+      x: -9.44187
+      y: -12.6552
+      z: 0.0
+
+  - display_name: A112 - Phong hop
+    id: 112
+    name: phong_hop_a112
+    orientation:
+      w: 0.421471
+      x: 0.0
+      y: 0.0
+      z: -0.906842
+    position:
+      x: -9.44187
+      y: -12.6552
+      z: 0.0
+
+  - display_name: A113 - Phong Ke hoach - Tai chinh
+    id: 113
+    name: phong_ke_hoach_tai_chinh
+    orientation:
+      w: 0.682181
+      x: 0.0
+      y: 0.0
+      z: 0.731183
+    position:
+      x: -4.12014
+      y: -21.8774
+      z: 0.0
+
+  - display_name: A114 - Phong hop
+    id: 114
+    name: phong_hop_a114
+    orientation:
+      w: 0.388493
+      x: 0.0
+      y: 0.0
+      z: 0.921452
+    position:
+      x: -9.44706
+      y: 8.51978
+      z: 0.0
+
+  - display_name: A115 - Phong Hieu truong
+    id: 115
+    name: phong_hieu_truong
+    orientation:
+      w: 0.999997
+      x: 0.0
+      y: 0.0
+      z: 0.00237056
+    position:
+      x: -14.8939
+      y: -12.1378
+      z: 0.0
+
+  - display_name: A116 - Phong Thi nghiem truyen thong DPT
+    id: 116
+    name: phong_thi_nghiem_truyen_thong_dpt
+    orientation:
+      w: 0.388493
+      x: 0.0
+      y: 0.0
+      z: 0.921452
+    position:
+      x: -9.44706
+      y: 8.51978
+      z: 0.0
+
+  - display_name: A117 - Phong Pho hieu truong
+    id: 117
+    name: phong_pho_hieu_truong
+    orientation:
+      w: 0.999925
+      x: 0.0
+      y: 0.0
+      z: -0.0122476
+    position:
+      x: -14.8671
+      y: 8.74223
+      z: 0.0
+
+  - display_name: A120 - Phong may Chuong trinh tien tien
+    id: 120
+    name: phong_may_chuong_trinh_tien_tien
+    orientation:
+      w: 0.914118
+      x: 0.0
+      y: 0.0
+      z: 0.405449
+    position:
+      x: 16.3229
+      y: 13.5951
+      z: 0.0
+
+  - display_name: A125 - Phong Dao tao SDH - KHCN & QHDN
+    id: 125
+    name: phong_dao_tao_sdh_khcn_qhdn_a125
+    orientation:
+      w: 0.713698
+      x: 0.0
+      y: 0.0
+      z: -0.700453
+    position:
+      x: 9.84601
+      y: 17.4624
+      z: 0.0
+
+  - display_name: A127 - Phong Dao tao SDH - KHCN & QHDN
+    id: 127
+    name: phong_dao_tao_sdh_khcn_qhdn_a127
+    orientation:
+      w: 0.702374
+      x: 0.0
+      y: 0.0
+      z: -0.711809
+    position:
+      x: 17.1507
+      y: 17.2744
+      z: 0.0
+
+frame_id: map

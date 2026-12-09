@@ -1,4 +1,4 @@
-# launch/rviz_view_launch.py
+# launch/rviz_launch.py
 # ──────────────────────────────────────────────────────────────────────────────
 # Chạy trên LAPTOP — chỉ khởi động RViz2
 #
@@ -14,7 +14,7 @@
 #   (cần khởi động fast-discovery-server trên Jetson trước)
 #
 # Chạy trên laptop:
-#   ros2 launch mobile_robot rviz_view_launch.py
+#   ros2 launch mobile_robot rviz_launch.py
 # ──────────────────────────────────────────────────────────────────────────────
 
 import os

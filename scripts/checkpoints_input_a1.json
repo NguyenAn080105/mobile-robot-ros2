@@ -1,0 +1,18 @@
+[
+  {"id": 0, "name": "sanh_chinh_toa_a", "display_name": "Sanh chinh Toa A"},
+  {"id": 100, "name": "thu_vien", "display_name": "Thu vien"},
+  {"id": 101, "name": "phong_cong_tac_sinh_vien", "display_name": "A101 - Phong Cong tac sinh vien"},
+  {"id": 102, "name": "phong_dao_tao_dai_hoc_chinh_quy", "display_name": "A102 - Phong Dao tao Dai hoc chinh quy"},
+  {"id": 103, "name": "phong_y_te", "display_name": "A103 - Phong Y te"},
+  {"id": 106, "name": "phong_hoc_chuong_trinh_tien_tien", "display_name": "A106 - Phong hoc Chuong trinh tien tien"},
+  {"id": 110, "name": "phong_thi_nghiem_he_thong_thong_tin", "display_name": "A110 - Phong Thi nghiem He thong thong tin"},
+  {"id": 112, "name": "phong_hop_a112", "display_name": "A112 - Phong hop"},
+  {"id": 113, "name": "phong_ke_hoach_tai_chinh", "display_name": "A113 - Phong Ke hoach - Tai chinh"},
+  {"id": 114, "name": "phong_hop_a114", "display_name": "A114 - Phong hop"},
+  {"id": 115, "name": "phong_hieu_truong", "display_name": "A115 - Phong Hieu truong"},
+  {"id": 116, "name": "phong_thi_nghiem_truyen_thong_dpt", "display_name": "A116 - Phong Thi nghiem truyen thong DPT"},
+  {"id": 117, "name": "phong_pho_hieu_truong", "display_name": "A117 - Phong Pho hieu truong"},
+  {"id": 120, "name": "phong_may_chuong_trinh_tien_tien", "display_name": "A120 - Phong may Chuong trinh tien tien"},
+  {"id": 125, "name": "phong_dao_tao_sdh_khcn_qhdn_a125", "display_name": "A125 - Phong Dao tao SDH - KHCN & QHDN"},
+  {"id": 127, "name": "phong_dao_tao_sdh_khcn_qhdn_a127", "display_name": "A127 - Phong Dao tao SDH - KHCN & QHDN"}
+]

@@ -287,7 +287,7 @@ global_costmap:
         map_subscribe_transient_local: True  # dùng QoS latched/transient-local cho topic /map
 
       obstacle_layer:
-        plugin: "nav2_costmap_2d::ObstacleLayer"
+        plugin: "nav2_costmap_2d::ObstacleLayer "
         enabled: True
         observation_sources: scan
         scan:

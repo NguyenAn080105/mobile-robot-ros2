@@ -69,7 +69,7 @@
         <sensor name="lidar" type="ray">
             <pose>0 0 0 0 0 0</pose>
             <always_on>true</always_on>
-            <visualize>true</visualize> <update_rate>10</update_rate>
+            <visualize>false</visualize> <update_rate>10</update_rate>
             <ray>
                 <scan>
                     <horizontal>
@@ -129,6 +129,7 @@
      <!-- ==================== ULTRASONIC SENSORS (Gazebo) ==================== -->
     <xacro:macro name="gazebo_ultrasonic" params="name max_range fov">
         <gazebo reference="${name}_link">
+            <material>Gazebo/SkyBlue</material>
             <sensor name="${name}_sensor" type="ray">
                 <always_on>true</always_on>
                 <update_rate>10</update_rate>
@@ -171,15 +172,24 @@
             </sensor>
         </gazebo>
     </xacro:macro>
-    <xacro:gazebo_ultrasonic name="us_top_left"   max_range="1.0" fov="0.2618"/>
-    <xacro:gazebo_ultrasonic name="us_top_right"  max_range="1.0" fov="0.2618"/>
+    <!-- <xacro:gazebo_ultrasonic name="us_top_left"   max_range="2.5" fov="0.2618"/>
+    <xacro:gazebo_ultrasonic name="us_top_right"  max_range="2.5" fov="0.2618"/>
 
-    <xacro:gazebo_ultrasonic name="us_mid_1_left"   max_range="1.0" fov="0.2618"/>
-    <xacro:gazebo_ultrasonic name="us_mid_1_right"  max_range="1.0" fov="0.2618"/>
+    <xacro:gazebo_ultrasonic name="us_mid_top_left"   max_range="2.5" fov="0.2618"/>
+    <xacro:gazebo_ultrasonic name="us_mid_top_right"  max_range="2.5" fov="0.2618"/>
 
-    <xacro:gazebo_ultrasonic name="us_mid_2_left"   max_range="1.0" fov="0.2618"/>
-    <xacro:gazebo_ultrasonic name="us_mid_2_right"  max_range="1.0" fov="0.2618"/>
+    <xacro:gazebo_ultrasonic name="us_mid_bot_left"   max_range="2.5" fov="0.2618"/>
+    <xacro:gazebo_ultrasonic name="us_mid_bot_right"  max_range="2.5" fov="0.2618"/>
 
-    <xacro:gazebo_ultrasonic name="us_bot_left"   max_range="1.0" fov="0.2618"/>
-    <xacro:gazebo_ultrasonic name="us_bot_right"  max_range="1.0" fov="0.2618"/>
+    <xacro:gazebo_ultrasonic name="us_bot_left"   max_range="2.5" fov="0.2618"/>
+    <xacro:gazebo_ultrasonic name="us_bot_right"  max_range="2.5" fov="0.2618"/> -->
+
+    <xacro:gazebo_ultrasonic name="us_top_left"   max_range="1.5" fov="0.2618"/>
+    <xacro:gazebo_ultrasonic name="us_top_right"  max_range="1.5" fov="0.2618"/>
+
+    <xacro:gazebo_ultrasonic name="us_mid_left"   max_range="1.5" fov="0.2618"/>
+    <xacro:gazebo_ultrasonic name="us_mid_right"  max_range="1.5" fov="0.2618"/>
+
+    <xacro:gazebo_ultrasonic name="us_bot_left"   max_range="1.5" fov="0.2618"/>
+    <xacro:gazebo_ultrasonic name="us_bot_right"  max_range="1.5" fov="0.2618"/>
 </robot>
